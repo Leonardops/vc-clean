@@ -1,0 +1,30 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 32px;
+    background-color: var(--azul-escuro);
+}
+
+.header h1 {
+    text-decoration-color: var(--branco);
+    font-size: 1.5rem;
+}
+
+.header nav {
+    text-decoration-color: var(--branco);
+    text-decoration: none;
+    margin: 0 12px;
+
+}
+
+.header nav a :hover {
+    color: var(--azul-principal);
+}
+
+.header button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
